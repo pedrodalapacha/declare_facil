@@ -300,7 +300,7 @@ Paleta **"Aromaterapia e Bem-estar Moderno Verde"**, aplicada nas células, nas 
     <td>
       <strong>Pedro Christo</strong><br>
       Projeto do bootcamp Santander – Excel com IA (Claude) · DIO<br><br>
-      <a href="https://www.linkedin.com/in/pedro-christo-9001b62b4/">
+      <a href="https://www.linkedin.com/in/pedro-christo-reis-9001b62b4/">
         <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pedro%20Christo-005741?style=for-the-badge&logo=linkedin&logoColor=white">
       </a>
     </td>
